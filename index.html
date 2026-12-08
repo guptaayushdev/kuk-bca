@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#faf7f2">
+  <title>KUK BCA · Topper's Revision Notebook</title>
+  <!-- Tailwind CDN is included; project styling and behavior are in the companion files styles.css and app.js. -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Caveat:wght@500;600;700&family=JetBrains+Mono:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="./styles.css">
+  <script src="./app.js" defer></script>
+</head>
+<body>
+  <div id="app">
+    <div class="top-line"><div class="brand">KUK <span>✦</span> BCA · REVISION NOTEBOOK</div><div class="date-chip">WARM PAPER · CLEAR ANSWERS · STEADY MARKS</div></div>
+    <header class="hero">
+      <div>
+        <div class="eyebrow">Your calm, practical exam studio</div>
+        <h1>One clear concept at a time.<br>You've got this.</h1>
+        <p class="hero-copy" id="heroCopy">Choose a course to open story notes, three practice papers and a last-night cheat sheet.</p>
+      </div>
+      <aside class="hero-note"><div class="hand">A senior's note ✎</div><p>Don't try to memorize a whole chapter in one sitting. Understand one story, learn its keywords, then sketch the tiny diagram.</p></aside>
+    </header>
+    <div class="source-alert" id="sourceAlert"></div>
+    <div class="section-label">Pick the paper you're revising</div>
+    <div class="course-picker" id="coursePicker"></div>
+    <div class="progress-card" id="progressCard" aria-live="polite"></div>
+    <div id="syllabusHolder"></div>
+    <nav class="tabs" id="tabNav" aria-label="Study guide sections"></nav>
+    <main class="panel" id="panel" tabindex="-1"></main>
+    <footer class="footer"><span>Built for focused revision · Use the stories first, then practise writing from memory.</span><span>Source: KUK BCA Syllabus 2024–25, pp. 1–9. Supplementary depth aligned to Pressman, Sommerville, Jalote, Tanenbaum, Forouzan, MDN, Node/Express and OWASP. Titles only—no reading links added.</span></footer>
+  </div>
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+</body>
+</html>
